@@ -1,0 +1,72 @@
+body {
+    padding-top: 70px;
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  }
+  
+  /* Carousel */
+  #carouselExample {
+    max-height: 300px;
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.1);
+  }
+  
+  #carouselExample .carousel-inner img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+  }
+  
+  #carouselExample .carousel-item.active img {
+    transform: scale(1.05);
+  }
+  
+  /* Scrollspy offset */
+  section[id] {
+    scroll-margin-top: 80px;
+  }
+  
+  /* Custom progress bar colors */
+  .progress-bar.bg-info {
+    background-color: #0d6efd !important; /* Azul Bootstrap padrão */
+  }
+  
+  /* Botão de adicionar curso com popover */
+  [data-bs-toggle-second="popover"] {
+    cursor: pointer;
+  }
+  
+  /* Cards */
+  .card {
+    box-shadow: 0 2px 8px rgb(0 0 0 / 0.1);
+    transition: transform 0.2s ease;
+  }
+  
+  .card:hover {
+    transform: translateY(-5px);
+  }
+  
+  /* Ajuste das badges por categoria */
+  .badge.text-bg-primary {
+    background-color: #0d6efd !important; /* Idiomas */
+  }
+  .badge.text-bg-secondary {
+    background-color: #6c757d !important; /* Informática */
+  }
+  .badge.text-bg-info {
+    background-color: #198754 !important; /* Administração - verde */
+  }
+  .badge.text-bg-warning {
+    background-color: #ffc107 !important; /* Educacional - amarelo */
+  }
+  .badge.text-bg-dark {
+    background-color: #343a40 !important; /* Outros */
+  }
+  
+  /* Scrollbar suave para o body */
+  html {
+    scroll-behavior: smooth;
+  }
+  
